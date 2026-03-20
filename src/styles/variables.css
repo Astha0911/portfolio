@@ -1,0 +1,54 @@
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-Variable.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 300 700;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../assets/fonts/DMSans-Variable.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 300 800;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../assets/fonts/JetBrainsMono-Variable.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 200 800;
+}
+
+:root {
+  --color-bg: #0e1a14;
+  --color-surface: rgba(28, 48, 32, 0.55);
+  --color-border: rgba(134, 187, 143, 0.18);
+  --color-sage: #8fbc8f;
+  --color-mint: #a8d5b5;
+  --color-moss: #4a7c59;
+  --color-evergreen: #1e3a2f;
+  --color-text-primary: #e8f5ee;
+  --color-text-secondary: #9dbfaa;
+  --color-glow: rgba(143, 188, 143, 0.25);
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "DM Sans", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+
+  --container: min(1120px, calc(100vw - 2.5rem));
+
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+}
