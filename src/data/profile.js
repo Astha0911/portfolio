@@ -11,7 +11,6 @@ const profile = {
     summary:
       "CS undergraduate at Galgotias University with strong fundamentals in Java, Python, DSA, and web application development.",
     location: "Varanasi, UP",
-    phone: "+91 7081078104",
     email: "raiastha32@gmail.com",
     linkedin: "https://linkedin.com/in/astha-rai-b31a2231b",
     github: "https://github.com/"
@@ -111,12 +110,6 @@ const profile = {
         label: "LinkedIn",
         value: "linkedin.com/in/astha-rai-b31a2231b",
         href: "https://linkedin.com/in/astha-rai-b31a2231b"
-      },
-      {
-        type: "phone",
-        label: "Phone",
-        value: "+91 7081078104",
-        href: "tel:+917081078104"
       }
     ]
   },
