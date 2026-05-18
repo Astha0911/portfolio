@@ -1,4 +1,4 @@
-import { FaEnvelope, FaLinkedin, FaPhoneAlt } from "react-icons/fa";
+import { FaEnvelope, FaLinkedin } from "react-icons/fa";
 import profile from "../../data/profile";
 import useScrollReveal from "../../hooks/useScrollReveal";
 import ScrollReveal from "../effects/ScrollReveal";
@@ -6,8 +6,7 @@ import GlassCard from "../ui/GlassCard";
 
 const icons = {
   email: FaEnvelope,
-  linkedin: FaLinkedin,
-  phone: FaPhoneAlt
+  linkedin: FaLinkedin
 };
 
 const Contact = () => {

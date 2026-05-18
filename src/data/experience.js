@@ -20,6 +20,17 @@ const experience = [
       "Observed enterprise data processing practices in EDP environments.",
       "Connected theoretical coursework with industrial execution standards."
     ]
+  },
+  {
+    id: "aicte-java-full-stack",
+    role: "Java Full Stack Intern",
+    company: "AICTE Virtual Internship",
+    period: "Virtual Program",
+    points: [
+      "Worked on Java full-stack workflows from backend logic to frontend integration.",
+      "Strengthened understanding of API-based communication and application structure.",
+      "Applied practical development patterns in a guided virtual internship environment."
+    ]
   }
 ];
 

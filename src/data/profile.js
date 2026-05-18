@@ -46,9 +46,9 @@ const profile = {
     traits: ["Curious", "Structured", "User-focused", "Collaborative"],
     stats: [
       { label: "CGPA", value: 8.97, suffix: "/10" },
-      { label: "Projects", value: 2, suffix: "+" },
-      { label: "Internships", value: 2, suffix: "" },
-      { label: "Certifications", value: 3, suffix: "" }
+      { label: "Projects", value: 6, suffix: "+" },
+      { label: "Internships", value: 3, suffix: "" },
+      { label: "Certifications", value: 3, suffix: "+" }
     ]
   },
   skills: {

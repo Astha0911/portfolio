@@ -1,10 +1,37 @@
 import { motion as Motion } from "framer-motion";
 import { FaArrowDown, FaDownload } from "react-icons/fa";
+import {
+  FaCss3Alt,
+  FaDatabase,
+  FaGitAlt,
+  FaGithub,
+  FaHtml5,
+  FaJava,
+  FaPython,
+  FaReact
+} from "react-icons/fa";
+import { SiGooglecolab, SiJavascript, SiJupyter } from "react-icons/si";
+import { VscVscode } from "react-icons/vsc";
 import profile from "../../data/profile";
 import useTypewriter from "../../hooks/useTypewriter";
 import AnimatedText from "../ui/AnimatedText";
 import Button from "../ui/Button";
 import ScrollReveal from "../effects/ScrollReveal";
+
+const heroTechIcons = [
+  FaJava,
+  FaPython,
+  SiJavascript,
+  FaReact,
+  FaHtml5,
+  FaCss3Alt,
+  FaDatabase,
+  FaGitAlt,
+  FaGithub,
+  VscVscode,
+  SiJupyter,
+  SiGooglecolab
+];
 
 const Hero = () => {
   const typedText = useTypewriter(profile.person.typedRoles);
@@ -26,7 +53,7 @@ const Hero = () => {
               href={`/${profile.resume.fileName}`}
               variant="ghost"
               icon={FaDownload}
-              download
+              newTab
             />
           </div>
           <a className="hero-scroll focus-outline" href="#about" aria-label={profile.hero.scrollLabel}>
@@ -37,13 +64,15 @@ const Hero = () => {
 
         <ScrollReveal className="hero-decoration" delay={0.15}>
           <div className="glass-grid">
-            {Array.from({ length: 12 }).map((_, index) => (
-              <Motion.span
+            {heroTechIcons.map((Icon, index) => (
+              <Motion.div
                 key={`sq-${index}`}
                 className="glass-square"
                 style={{ animationDelay: `${index * 0.12}s` }}
                 whileHover={{ scale: 1.03 }}
-              />
+              >
+                <Icon className="glass-square-icon" aria-hidden="true" />
+              </Motion.div>
             ))}
           </div>
         </ScrollReveal>

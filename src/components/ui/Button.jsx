@@ -1,6 +1,6 @@
 import { motion as Motion } from "framer-motion";
 
-const Button = ({ label, href, variant = "solid", icon: Icon, download = false }) => {
+const Button = ({ label, href, variant = "solid", icon: Icon, download = false, newTab = false }) => {
   const className = variant === "ghost" ? "glass-button focus-outline ghost-btn" : "glass-button focus-outline";
 
   return (
@@ -10,6 +10,8 @@ const Button = ({ label, href, variant = "solid", icon: Icon, download = false }
       className={className}
       href={href}
       download={download}
+      target={newTab ? "_blank" : undefined}
+      rel={newTab ? "noreferrer" : undefined}
       aria-label={label}
     >
       {Icon ? <Icon aria-hidden="true" /> : null}

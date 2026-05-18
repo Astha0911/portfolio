@@ -20,16 +20,16 @@
 }
 
 :root {
-  --color-bg: #0e1a14;
-  --color-surface: rgba(28, 48, 32, 0.55);
-  --color-border: rgba(134, 187, 143, 0.18);
-  --color-sage: #8fbc8f;
-  --color-mint: #a8d5b5;
-  --color-moss: #4a7c59;
-  --color-evergreen: #1e3a2f;
-  --color-text-primary: #e8f5ee;
-  --color-text-secondary: #9dbfaa;
-  --color-glow: rgba(143, 188, 143, 0.25);
+  --color-bg: #050505;
+  --color-surface: rgba(18, 18, 18, 0.62);
+  --color-border: rgba(255, 255, 255, 0.18);
+  --color-sage: #8a8a8a;
+  --color-mint: #f0f0f0;
+  --color-moss: #3b3b3b;
+  --color-evergreen: #121212;
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #b5b5b5;
+  --color-glow: rgba(255, 255, 255, 0.16);
 
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-body: "DM Sans", "Segoe UI", sans-serif;
